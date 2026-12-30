@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 930" width="1400" height="930" role="img" aria-labelledby="d1title d1desc" xml:lang="th">
+<title id="d1title">Entity–Relationship Diagram</title>
+<desc id="d1desc">ฐานข้อมูล PostgreSQL แยกเว็บไซต์บนโดเมนเดียวกันได้ตามพาธ เช่น /web1/  /web2/  และ /web3/</desc>
+<style>text{font-family:Arial,Thonburi,Tahoma,"Noto Sans Thai",sans-serif}.label{letter-spacing:1.7px}.mono{font-family:Menlo,Consolas,"Liberation Mono",monospace}</style>
+<rect x="0" y="0" width="1400" height="930" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<rect x="58" y="46" width="8" height="13" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/><rect x="71" y="39" width="8" height="20" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/><rect x="84" y="32" width="8" height="27" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/>
+<text x="108" y="54" font-size="15" font-weight="700" fill="#2358cf" text-anchor="start" class="label">VISIT COUNTER   /   SYSTEM DESIGN</text>
+<text x="1342" y="54" font-size="17" font-weight="700" fill="#4a607a" text-anchor="end" class="mono">01   /   04</text>
+<text x="58" y="106" font-size="39" font-weight="700" fill="#122647" text-anchor="start">Entity–Relationship Diagram</text>
+<text x="58" y="143" font-size="21" font-weight="400" fill="#4a607a" text-anchor="start">ฐานข้อมูล PostgreSQL แยกเว็บไซต์บนโดเมนเดียวกันได้ตามพาธ เช่น /web1/  /web2/  และ /web3/</text>
+<rect x="58" y="232" width="498" height="304" rx="14" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="58" y="232" width="498" height="64" rx="14" fill="#2358cf" stroke="none" stroke-width="1"/>
+<rect x="58" y="264" width="498" height="32" rx="0" fill="#2358cf" stroke="none" stroke-width="1"/>
+<text x="78" y="273" font-size="25" font-weight="700" fill="#fff" text-anchor="start" class="mono">sites</text>
+<text x="536" y="272" font-size="20" font-weight="400" fill="#fff" text-anchor="end">เว็บไซต์ที่ลงทะเบียน</text>
+<rect x="75" y="306" width="39" height="28" rx="6" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<text x="94.5" y="326" font-size="15" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">PK</text>
+<text x="126" y="327" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">id</text>
+<text x="259" y="326" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="363" y="327" font-size="19" font-weight="400" fill="#203753" text-anchor="start">รหัสเว็บไซต์</text>
+<rect x="59" y="344" width="496" height="48" rx="0" fill="#f6f8fb" stroke="none" stroke-width="1"/>
+<path d="M59 344 L555 344" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="126" y="375" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">name</text>
+<text x="259" y="374" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="363" y="375" font-size="19" font-weight="400" fill="#203753" text-anchor="start">ชื่อเว็บไซต์</text>
+<path d="M59 392 L555 392" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="126" y="423" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">origin</text>
+<text x="259" y="422" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="363" y="423" font-size="19" font-weight="400" fill="#203753" text-anchor="start">ต้นทางที่อนุญาต</text>
+<rect x="59" y="440" width="496" height="48" rx="0" fill="#f6f8fb" stroke="none" stroke-width="1"/>
+<path d="M59 440 L555 440" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="126" y="471" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">path_prefix</text>
+<text x="259" y="470" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="363" y="471" font-size="19" font-weight="400" fill="#203753" text-anchor="start">พาธ  DEFAULT '/'</text>
+<path d="M59 488 L555 488" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="126" y="519" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">created_at</text>
+<text x="259" y="518" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">BIGINT</text>
+<text x="363" y="519" font-size="19" font-weight="400" fill="#203753" text-anchor="start">เวลาลงทะเบียน</text>
+<rect x="674" y="184" width="668" height="496" rx="14" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="674" y="184" width="668" height="64" rx="14" fill="#122647" stroke="none" stroke-width="1"/>
+<rect x="674" y="216" width="668" height="32" rx="0" fill="#122647" stroke="none" stroke-width="1"/>
+<text x="694" y="225" font-size="25" font-weight="700" fill="#fff" text-anchor="start" class="mono">visits</text>
+<text x="1322" y="224" font-size="20" font-weight="400" fill="#fff" text-anchor="end">รายการเข้าชม</text>
+<rect x="691" y="258" width="39" height="28" rx="6" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<text x="710.5" y="278" font-size="15" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">PK</text>
+<text x="742" y="279" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">id</text>
+<text x="892" y="278" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">BIGSERIAL</text>
+<text x="1007" y="279" font-size="19" font-weight="400" fill="#203753" text-anchor="start">รหัสรายการที่ระบบสร้างให้</text>
+<rect x="675" y="296" width="666" height="48" rx="0" fill="#f6f8fb" stroke="none" stroke-width="1"/>
+<path d="M675 296 L1341 296" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<rect x="691" y="306" width="39" height="28" rx="6" fill="#e7f7f3" stroke="none" stroke-width="1"/>
+<text x="710.5" y="326" font-size="15" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">FK</text>
+<text x="742" y="327" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">site_id</text>
+<text x="892" y="326" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="1007" y="327" font-size="19" font-weight="400" fill="#203753" text-anchor="start">รหัสเว็บไซต์ อ้างอิง sites.id</text>
+<path d="M675 344 L1341 344" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="742" y="375" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">event_id</text>
+<text x="892" y="374" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="1007" y="375" font-size="19" font-weight="400" fill="#203753" text-anchor="start">รหัสเหตุการณ์เปิดหน้าเว็บ</text>
+<rect x="675" y="392" width="666" height="48" rx="0" fill="#f6f8fb" stroke="none" stroke-width="1"/>
+<path d="M675 392 L1341 392" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="742" y="423" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">visitor_id</text>
+<text x="892" y="422" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="1007" y="423" font-size="19" font-weight="400" fill="#203753" text-anchor="start">รหัสผู้เข้าชมในเบราว์เซอร์</text>
+<path d="M675 440 L1341 440" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="742" y="471" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">visited_at</text>
+<text x="892" y="470" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">BIGINT</text>
+<text x="1007" y="471" font-size="19" font-weight="400" fill="#203753" text-anchor="start">เวลาที่เข้าชม</text>
+<rect x="675" y="488" width="666" height="48" rx="0" fill="#f6f8fb" stroke="none" stroke-width="1"/>
+<path d="M675 488 L1341 488" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="742" y="519" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">path</text>
+<text x="892" y="518" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="1007" y="519" font-size="19" font-weight="400" fill="#203753" text-anchor="start">เส้นทางของหน้าเว็บ</text>
+<path d="M675 536 L1341 536" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="742" y="567" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">ip</text>
+<text x="892" y="566" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="1007" y="567" font-size="19" font-weight="400" fill="#203753" text-anchor="start">ที่อยู่ IP ของผู้เข้าชม</text>
+<rect x="675" y="584" width="666" height="48" rx="0" fill="#f6f8fb" stroke="none" stroke-width="1"/>
+<path d="M675 584 L1341 584" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="742" y="615" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">device</text>
+<text x="892" y="614" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="1007" y="615" font-size="19" font-weight="400" fill="#203753" text-anchor="start">ประเภทอุปกรณ์</text>
+<path d="M675 632 L1341 632" fill="none" stroke="#d9e3ee" stroke-width="1" />
+<text x="742" y="663" font-size="18" font-weight="700" fill="#122647" text-anchor="start" class="mono">browser</text>
+<text x="892" y="662" font-size="16" font-weight="400" fill="#4a607a" text-anchor="start" class="mono">TEXT</text>
+<text x="1007" y="663" font-size="19" font-weight="400" fill="#203753" text-anchor="start">ชื่อเบราว์เซอร์</text>
+<path d="M556 320 L674 320" fill="none" stroke="#4a607a" stroke-width="2.5" />
+<path d="M569 308 L569 332" fill="none" stroke="#4a607a" stroke-width="2.5" />
+<path d="M577 308 L577 332" fill="none" stroke="#4a607a" stroke-width="2.5" />
+<circle cx="638" cy="320" r="7" fill="#fff" stroke="#4a607a" stroke-width="2.5"/>
+<path d="M674 308 L654 320 L674 332" fill="none" stroke="#4a607a" stroke-width="2.5" />
+<text x="573" y="296" font-size="19" font-weight="700" fill="#122647" text-anchor="middle" class="mono">1</text>
+<text x="650" y="296" font-size="19" font-weight="700" fill="#122647" text-anchor="middle" class="mono">0..*</text>
+<rect x="58" y="560" width="498" height="120" rx="14" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<text x="82" y="595" font-size="22" font-weight="700" fill="#2358cf" text-anchor="start">ความสัมพันธ์แบบหนึ่งต่อหลาย</text>
+<text x="82" y="628" font-size="19" font-weight="400" fill="#122647" text-anchor="start">หนึ่งเว็บไซต์มีรายการเข้าชมได้ตั้งแต่ 0 รายการ</text>
+<text x="82" y="659" font-size="19" font-weight="400" fill="#122647" text-anchor="start">แต่ละรายการต้องอ้างถึงเว็บไซต์เพียงแห่งเดียว</text>
+<path d="M58 725 L1342 725" fill="none" stroke="#cfdaea" stroke-width="1.5" />
+<text x="58" y="761" font-size="15" font-weight="700" fill="#2358cf" text-anchor="start" class="label">UNIQUE PAIRS</text>
+<text x="58" y="796" font-size="19" font-weight="700" fill="#2358cf" text-anchor="start" class="mono">sites</text>
+<text x="155" y="796" font-size="19" font-weight="700" fill="#122647" text-anchor="start" class="mono">UNIQUE (origin, path_prefix)</text>
+<text x="58" y="830" font-size="19" font-weight="700" fill="#2358cf" text-anchor="start" class="mono">visits</text>
+<text x="155" y="830" font-size="19" font-weight="700" fill="#122647" text-anchor="start" class="mono">UNIQUE (site_id, event_id)</text>
+<path d="M625 748 L625 833" fill="none" stroke="#cfdaea" stroke-width="1.5" />
+<text x="674" y="761" font-size="15" font-weight="700" fill="#00736e" text-anchor="start" class="label">DAILY METRICS</text>
+<text x="674" y="796" font-size="20" font-weight="700" fill="#122647" text-anchor="start" class="mono">COUNT(*)</text>
+<text x="997" y="796" font-size="19" font-weight="400" fill="#203753" text-anchor="start">จำนวนครั้งที่เข้าชม</text>
+<text x="674" y="830" font-size="19" font-weight="700" fill="#122647" text-anchor="start" class="mono">COUNT(DISTINCT visitor_id)</text>
+<text x="997" y="830" font-size="19" font-weight="400" fill="#203753" text-anchor="start">จำนวนผู้เข้าชมไม่ซ้ำต่อเว็บต่อวัน</text>
+<path d="M58 865 L1342 865" fill="none" stroke="#cfdaea" stroke-width="1.5" />
+<text x="58" y="902" font-size="18" font-weight="400" fill="#4a607a" text-anchor="start">PK = คีย์หลัก    •    FK = คีย์นอก    •    UNIQUE = ห้ามซ้ำเมื่อรวมสองคอลัมน์    •    ทุกฟิลด์ในสองตารางนี้เป็น NOT NULL    •    เวลาเป็น Unix มิลลิวินาที แบ่งวันตามเวลาไทย (UTC+7)</text>
+</svg>

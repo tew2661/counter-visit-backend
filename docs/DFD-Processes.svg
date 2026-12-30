@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 930" width="1400" height="930" role="img" aria-labelledby="d3title d3desc" xml:lang="th">
+<title id="d3title">DFD · Process Decomposition</title>
+<desc id="d3desc">ขั้นตอน 1–3 ใช้ API ผู้ดูแล ระบบตรวจเซสชันและสิทธิ์ในฐานข้อมูลทุกครั้งที่อ่านรายงานหรือเพิ่มเว็บไซต์ ส่วนขั้นตอน 4–5 ใช้ counter.js</desc>
+<style>text{font-family:Arial,Thonburi,Tahoma,"Noto Sans Thai",sans-serif}.label{letter-spacing:1.7px}.mono{font-family:Menlo,Consolas,"Liberation Mono",monospace}</style>
+<rect x="0" y="0" width="1400" height="930" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<rect x="58" y="46" width="8" height="13" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/><rect x="71" y="39" width="8" height="20" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/><rect x="84" y="32" width="8" height="27" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/>
+<text x="108" y="54" font-size="15" font-weight="700" fill="#2358cf" text-anchor="start" class="label">VISIT COUNTER   /   SYSTEM DESIGN</text>
+<text x="1342" y="54" font-size="17" font-weight="700" fill="#4a607a" text-anchor="end" class="mono">04   /   04</text>
+<text x="58" y="106" font-size="39" font-weight="700" fill="#122647" text-anchor="start">DFD · Process Decomposition</text>
+<text x="58" y="143" font-size="21" font-weight="400" fill="#4a607a" text-anchor="start">ขั้นตอน 1–3 ใช้ API ผู้ดูแล ระบบตรวจเซสชันและสิทธิ์ในฐานข้อมูลทุกครั้งที่อ่านรายงานหรือเพิ่มเว็บไซต์ ส่วนขั้นตอน 4–5 ใช้ counter.js</text>
+
+<rect x="58" y="180" width="196" height="390" rx="0" fill="#f6f8fb" stroke="#cfdaea" stroke-width="2"/>
+<g fill="none" stroke="#2358cf" transform="translate(156 320) scale(1)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"><circle cx="0" cy="-12" r="10.5"/><path d="M-21 22 v-4 q0 -12 12 -12 h18 q12 0 12 12 v4 Z"/></g>
+<text x="156" y="383" font-size="22" font-weight="700" fill="#122647" text-anchor="middle">ผู้ดูแลระบบ</text>
+<text x="156" y="416" font-size="18" font-weight="400" fill="#4a607a" text-anchor="middle">ใช้งานผ่าน</text>
+<text x="156" y="445" font-size="18" font-weight="400" fill="#4a607a" text-anchor="middle">React SPA</text>
+<rect x="58" y="588" width="196" height="254" rx="0" fill="#f6f8fb" stroke="#cfdaea" stroke-width="2"/>
+<g fill="none" stroke="#2358cf" transform="translate(156 660) scale(1)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"><rect x="-28" y="-21" width="56" height="42" rx="6"/><path d="M-28 -8 H28 M-20 -14.5 h0.3 M-13 -14.5 h0.3 M-6 -14.5 h0.3 M-11 1 l-6 5 6 5 M11 1 l6 5 -6 5 M3 -2 l-6 16"/></g>
+<text x="156" y="723" font-size="22" font-weight="700" fill="#122647" text-anchor="middle">เบราว์เซอร์</text>
+<text x="156" y="756" font-size="18" font-weight="400" fill="#4a607a" text-anchor="middle">ของผู้เข้าชม</text>
+<text x="156" y="785" font-size="18" font-weight="400" fill="#4a607a" text-anchor="middle">ที่ฝัง counter.js</text>
+<rect x="514" y="180" width="300" height="118" rx="22" fill="#122647" stroke="none" stroke-width="2"/>
+<text x="664" y="209" font-size="17" font-weight="700" fill="#9cc0ff" text-anchor="middle" class="mono">1.0</text>
+<text x="664" y="244" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">ยืนยันตัวตน</text>
+<text x="664" y="274" font-size="17" font-weight="400" fill="#d3e3fa" text-anchor="middle">ตรวจรหัสผ่านและออก JWT</text>
+<text x="384" y="208" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">รหัสผ่านหรือคุกกี้ต่ออายุ</text>
+<path d="M254 218H506" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M514 218l-12 -6v12Z" fill="#2358cf"/>
+<text x="384" y="264" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">คุกกี้ JWT และรหัส CSRF</text>
+<path d="M514 274H262" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M254 274l12 -6v12Z" fill="#00736e"/>
+<rect x="1094" y="180" width="248" height="36.333333333333336" rx="0" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<path d="M1342 180H1094v36.333333333333336H1342M1146 180v36.333333333333336" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="204.16666666666666" font-size="17" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">D3</text>
+<text x="1244" y="204.16666666666666" font-size="18" font-weight="700" fill="#122647" text-anchor="middle">บัญชีและสิทธิ์</text>
+<rect x="1094" y="222.33333333333334" width="248" height="75.66666666666667" rx="0" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<path d="M1342 222.33333333333334H1094v75.66666666666667H1342M1146 222.33333333333334v75.66666666666667" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="266.1666666666667" font-size="17" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">D4</text>
+<text x="1244" y="266.1666666666667" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">auth_sessions</text>
+<text x="954" y="197" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ข้อมูลบัญชีผู้ดูแล</text>
+<path d="M1094 207H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 207l12 -6v12Z" fill="#00736e"/>
+<text x="954" y="236" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">สถานะและรุ่นของเซสชัน</text>
+<path d="M1094 246H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 246l12 -6v12Z" fill="#00736e"/>
+<text x="954" y="276" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">สร้าง ต่ออายุ หรือยกเลิก</text>
+<path d="M814 286H1086" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M1094 286l-12 -6v12Z" fill="#2358cf"/>
+<rect x="514" y="316" width="300" height="118" rx="22" fill="#122647" stroke="none" stroke-width="2"/>
+<text x="664" y="345" font-size="17" font-weight="700" fill="#9cc0ff" text-anchor="middle" class="mono">2.0</text>
+<text x="664" y="380" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">ลงทะเบียนเว็บไซต์</text>
+<text x="664" y="410" font-size="17" font-weight="400" fill="#d3e3fa" text-anchor="middle">ตรวจสิทธิ์ sites.write</text>
+<text x="384" y="344" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ชื่อเว็บ ที่อยู่ และคีย์คำขอ</text>
+<path d="M254 354H506" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M514 354l-12 -6v12Z" fill="#2358cf"/>
+<text x="384" y="400" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">รหัสเว็บและโค้ดติดตั้ง</text>
+<path d="M514 410H262" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M254 410l12 -6v12Z" fill="#00736e"/>
+<rect x="1094" y="316" width="248" height="36.333333333333336" rx="0" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<path d="M1342 316H1094v36.333333333333336H1342M1146 316v36.333333333333336" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="340.1666666666667" font-size="17" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">D1</text>
+<text x="1244" y="340.1666666666667" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">sites</text>
+<rect x="1094" y="358.3333333333333" width="248" height="75.66666666666667" rx="0" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<path d="M1342 358.3333333333333H1094v75.66666666666667H1342M1146 358.3333333333333v75.66666666666667" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="402.16666666666663" font-size="17" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">D5</text>
+<text x="1244" y="402.16666666666663" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">site_requests</text>
+<text x="954" y="333" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ชื่อเว็บ ต้นทาง และพาธ</text>
+<path d="M814 343H1086" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M1094 343l-12 -6v12Z" fill="#2358cf"/>
+<text x="954" y="372" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ผลของคำขอเดิม</text>
+<path d="M1094 382H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 382l12 -6v12Z" fill="#00736e"/>
+<text x="954" y="412" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">คีย์คำขอและรหัสเว็บไซต์</text>
+<path d="M814 422H1086" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M1094 422l-12 -6v12Z" fill="#2358cf"/>
+<rect x="514" y="452" width="300" height="118" rx="22" fill="#122647" stroke="none" stroke-width="2"/>
+<text x="664" y="481" font-size="17" font-weight="700" fill="#9cc0ff" text-anchor="middle" class="mono">3.0</text>
+<text x="664" y="516" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">แสดงรายงาน</text>
+<text x="664" y="546" font-size="17" font-weight="400" fill="#d3e3fa" text-anchor="middle">ตรวจสิทธิ์ reports.read</text>
+<text x="384" y="480" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">เว็บไซต์ วันที่ และตัวกรอง</text>
+<path d="M254 490H506" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M514 490l-12 -6v12Z" fill="#2358cf"/>
+<text x="384" y="536" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">รายงาน ประวัติ หรือ CSV</text>
+<path d="M514 546H262" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M254 546l12 -6v12Z" fill="#00736e"/>
+<rect x="1094" y="452" width="248" height="56" rx="0" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<path d="M1342 452H1094v56H1342M1146 452v56" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="486" font-size="17" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">D1</text>
+<text x="1244" y="486" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">sites</text>
+<rect x="1094" y="514" width="248" height="56" rx="0" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<path d="M1342 514H1094v56H1342M1146 514v56" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="548" font-size="17" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">D2</text>
+<text x="1244" y="548" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">visits</text>
+<text x="954" y="483" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">รายชื่อเว็บไซต์</text>
+<path d="M1094 493H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 493l12 -6v12Z" fill="#00736e"/>
+<text x="954" y="542" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ข้อมูลตามตัวกรอง</text>
+<path d="M1094 552H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 552l12 -6v12Z" fill="#00736e"/>
+<rect x="514" y="588" width="300" height="118" rx="22" fill="#122647" stroke="none" stroke-width="2"/>
+<text x="664" y="617" font-size="17" font-weight="700" fill="#9cc0ff" text-anchor="middle" class="mono">4.0</text>
+<text x="664" y="652" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">บันทึกการเข้าชม</text>
+<text x="664" y="682" font-size="17" font-weight="400" fill="#d3e3fa" text-anchor="middle">ตรวจต้นทาง พาธ และรายการซ้ำ</text>
+<text x="384" y="616" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">รหัสเว็บและข้อมูลการเข้าชม</text>
+<path d="M254 626H506" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M514 626l-12 -6v12Z" fill="#2358cf"/>
+<text x="384" y="672" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ยอดสะสมหลังบันทึก</text>
+<path d="M514 682H262" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M254 682l12 -6v12Z" fill="#00736e"/>
+<rect x="1094" y="588" width="248" height="36.333333333333336" rx="0" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<path d="M1342 588H1094v36.333333333333336H1342M1146 588v36.333333333333336" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="612.1666666666666" font-size="17" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">D1</text>
+<text x="1244" y="612.1666666666666" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">sites</text>
+<rect x="1094" y="630.3333333333334" width="248" height="75.66666666666667" rx="0" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<path d="M1342 630.3333333333334H1094v75.66666666666667H1342M1146 630.3333333333334v75.66666666666667" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="674.1666666666667" font-size="17" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">D2</text>
+<text x="1244" y="674.1666666666667" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">visits</text>
+<text x="954" y="605" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ต้นทางและพาธที่อนุญาต</text>
+<path d="M1094 615H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 615l12 -6v12Z" fill="#00736e"/>
+<text x="954" y="644" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">รายการเข้าชมใหม่</text>
+<path d="M814 654H1086" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M1094 654l-12 -6v12Z" fill="#2358cf"/>
+<text x="954" y="684" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ยอดสะสมของเว็บไซต์</text>
+<path d="M1094 694H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 694l12 -6v12Z" fill="#00736e"/>
+<rect x="514" y="724" width="300" height="118" rx="22" fill="#122647" stroke="none" stroke-width="2"/>
+<text x="664" y="753" font-size="17" font-weight="700" fill="#9cc0ff" text-anchor="middle" class="mono">5.0</text>
+<text x="664" y="788" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">อ่านยอดสะสม</text>
+<text x="664" y="818" font-size="17" font-weight="400" fill="#d3e3fa" text-anchor="middle">นับครั้งและผู้เข้าชมไม่ซ้ำ</text>
+<text x="384" y="752" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">รหัสเว็บที่ต้องการดูยอด</text>
+<path d="M254 762H506" fill="none" stroke="#2358cf" stroke-width="2.2"/>
+<path d="M514 762l-12 -6v12Z" fill="#2358cf"/>
+<text x="384" y="808" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ยอดรวมและผู้เข้าชมไม่ซ้ำ</text>
+<path d="M514 818H262" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M254 818l12 -6v12Z" fill="#00736e"/>
+<rect x="1094" y="724" width="248" height="56" rx="0" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<path d="M1342 724H1094v56H1342M1146 724v56" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="758" font-size="17" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">D1</text>
+<text x="1244" y="758" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">sites</text>
+<rect x="1094" y="786" width="248" height="56" rx="0" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<path d="M1342 786H1094v56H1342M1146 786v56" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1120" y="820" font-size="17" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">D2</text>
+<text x="1244" y="820" font-size="18" font-weight="700" fill="#122647" text-anchor="middle" class="mono">visits</text>
+<text x="954" y="755" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">ข้อมูลเว็บไซต์</text>
+<path d="M1094 765H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 765l12 -6v12Z" fill="#00736e"/>
+<text x="954" y="814" font-size="17.5" font-weight="400" fill="#203753" text-anchor="middle">จำนวนครั้งและรหัสผู้เข้าชม</text>
+<path d="M1094 824H822" fill="none" stroke="#00736e" stroke-width="2.2"/>
+<path d="M814 824l12 -6v12Z" fill="#00736e"/>
+<path d="M58 865H1342" fill="none" stroke="#cfdaea" stroke-width="1.5"/>
+<text x="58" y="902" font-size="18" font-weight="400" fill="#4a607a" text-anchor="start">D3 รวม users, roles, permissions, user_roles และ role_permissions   •   ขั้นตอน 2 และ 3 อ่านสิทธิ์จาก D3 และตรวจเซสชันกับ D4 ทุกครั้ง</text>
+</svg>

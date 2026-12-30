@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 930" width="1400" height="930" role="img" aria-labelledby="d2title d2desc" xml:lang="th">
+<title id="d2title">DFD Level 0 · Context Diagram</title>
+<desc id="d2desc">ระบบรับข้อมูลจากสคริปต์ของเว็บไซต์และให้ผู้ดูแลจัดการเว็บไซต์ ดูรายงาน และดาวน์โหลดประวัติผ่านบัญชีที่มีสิทธิ์</desc>
+<style>text{font-family:Arial,Thonburi,Tahoma,"Noto Sans Thai",sans-serif}.label{letter-spacing:1.7px}.mono{font-family:Menlo,Consolas,"Liberation Mono",monospace}</style>
+<rect x="0" y="0" width="1400" height="930" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<rect x="58" y="46" width="8" height="13" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/><rect x="71" y="39" width="8" height="20" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/><rect x="84" y="32" width="8" height="27" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/>
+<text x="108" y="54" font-size="15" font-weight="700" fill="#2358cf" text-anchor="start" class="label">VISIT COUNTER   /   SYSTEM DESIGN</text>
+<text x="1342" y="54" font-size="17" font-weight="700" fill="#4a607a" text-anchor="end" class="mono">03   /   04</text>
+<text x="58" y="106" font-size="39" font-weight="700" fill="#122647" text-anchor="start">DFD Level 0 · Context Diagram</text>
+<text x="58" y="143" font-size="21" font-weight="400" fill="#4a607a" text-anchor="start">ระบบรับข้อมูลจากสคริปต์ของเว็บไซต์และให้ผู้ดูแลจัดการเว็บไซต์ ดูรายงาน และดาวน์โหลดประวัติผ่านบัญชีที่มีสิทธิ์</text>
+<rect x="58" y="264" width="244" height="236" rx="0" fill="#f6f8fb" stroke="#cfdaea" stroke-width="2"/>
+<g fill="none" stroke="#2358cf" transform="translate(180 326) scale(1.04)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"><rect x="-28" y="-21" width="56" height="42" rx="6"/><path d="M-28 -8 H28 M-20 -14.5 h0.3 M-13 -14.5 h0.3 M-6 -14.5 h0.3 M-11 1 l-6 5 6 5 M11 1 l6 5 -6 5 M3 -2 l-6 16"/></g>
+<text x="180" y="401" font-size="23" font-weight="700" fill="#122647" text-anchor="middle">เบราว์เซอร์</text>
+<text x="180" y="437" font-size="19" font-weight="400" fill="#4a607a" text-anchor="middle">ของผู้เข้าชมเว็บไซต์</text>
+<text x="180" y="466" font-size="19" font-weight="400" fill="#4a607a" text-anchor="middle">ที่ฝัง counter.js</text>
+<rect x="1098" y="264" width="244" height="236" rx="0" fill="#f6f8fb" stroke="#cfdaea" stroke-width="2"/>
+<g fill="none" stroke="#2358cf" transform="translate(1220 326) scale(1.04)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"><circle cx="0" cy="-12" r="10.5"/><path d="M-21 22 v-4 q0 -12 12 -12 h18 q12 0 12 12 v4 Z"/></g>
+<text x="1220" y="401" font-size="23" font-weight="700" fill="#122647" text-anchor="middle">ผู้ดูแลระบบ</text>
+<text x="1220" y="437" font-size="19" font-weight="400" fill="#4a607a" text-anchor="middle">จัดการเว็บไซต์ผ่าน</text>
+<text x="1220" y="466" font-size="19" font-weight="400" fill="#4a607a" text-anchor="middle">React SPA</text>
+<rect x="568" y="235" width="264" height="294" rx="42" fill="#122647" stroke="none" stroke-width="1"/>
+<circle cx="700" cy="307" r="33" fill="#254873" stroke="none" stroke-width="1"/>
+<text x="700" y="317" font-size="29" font-weight="700" fill="#fff" text-anchor="middle" class="mono">0</text>
+<text x="700" y="393" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">ระบบนับ</text>
+<text x="700" y="436" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">ผู้เข้าชมเว็บไซต์</text>
+<text x="435" y="276" font-size="19" font-weight="700" fill="#2358cf" text-anchor="middle">ข้อมูลการเข้าชม</text>
+<text x="435" y="306" font-size="18" font-weight="400" fill="#203753" text-anchor="middle">หรือคำขออ่านยอดสะสม</text>
+<path d="M302 326 L558 326" fill="none" stroke="#2358cf" stroke-width="2.5" /><path d="M568 326 l-13 -7 v14 Z" fill="#2358cf"/>
+<text x="965" y="276" font-size="19" font-weight="700" fill="#2358cf" text-anchor="middle">รหัสผ่านหรือคุกกี้ JWT</text>
+<text x="965" y="306" font-size="18" font-weight="400" fill="#203753" text-anchor="middle">ข้อมูลเว็บหรือเงื่อนไขรายงาน</text>
+<path d="M1098 326 L842 326" fill="none" stroke="#2358cf" stroke-width="2.5" /><path d="M832 326 l13 -7 v14 Z" fill="#2358cf"/>
+<text x="435" y="406" font-size="19" font-weight="700" fill="#00736e" text-anchor="middle">ยอดเข้าชมสะสม</text>
+<text x="435" y="436" font-size="18" font-weight="400" fill="#203753" text-anchor="middle">และจำนวนผู้เข้าชมไม่ซ้ำ</text>
+<path d="M568 456 L312 456" fill="none" stroke="#00736e" stroke-width="2.5" /><path d="M302 456 l13 -7 v14 Z" fill="#00736e"/>
+<text x="965" y="406" font-size="19" font-weight="700" fill="#00736e" text-anchor="middle">สถานะเข้าสู่ระบบและโค้ด</text>
+<text x="965" y="436" font-size="18" font-weight="400" fill="#203753" text-anchor="middle">รายงาน ประวัติ และไฟล์ CSV</text>
+<path d="M832 456 L1088 456" fill="none" stroke="#00736e" stroke-width="2.5" /><path d="M1098 456 l-13 -7 v14 Z" fill="#00736e"/>
+<rect x="58" y="605" width="622" height="222" rx="16" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<rect x="720" y="605" width="622" height="222" rx="16" fill="#e7f7f3" stroke="none" stroke-width="1"/>
+<rect x="84" y="634" width="70" height="32" rx="7" fill="#2358cf" stroke="none" stroke-width="1"/>
+<text x="119" y="656" font-size="17" font-weight="700" fill="#fff" text-anchor="middle" class="mono">POST</text>
+<text x="170" y="656" font-size="20" font-weight="700" fill="#122647" text-anchor="start" class="mono">/api/sites/:id/visits</text>
+<text x="84" y="707" font-size="20" font-weight="400" fill="#203753" text-anchor="start">เบราว์เซอร์ส่ง visitorId, eventId และ path</text>
+<text x="84" y="744" font-size="20" font-weight="400" fill="#203753" text-anchor="start">เซิร์ฟเวอร์อ่าน IP และ User-Agent จากคำขอ</text>
+<text x="84" y="781" font-size="20" font-weight="400" fill="#203753" text-anchor="start">แล้วระบุประเภทอุปกรณ์และเบราว์เซอร์</text>
+<rect x="746" y="634" width="60" height="32" rx="7" fill="#00736e" stroke="none" stroke-width="1"/>
+<text x="776" y="656" font-size="17" font-weight="700" fill="#fff" text-anchor="middle" class="mono">GET</text>
+<text x="822" y="656" font-size="20" font-weight="700" fill="#122647" text-anchor="start" class="mono">/api/sites/:id/count</text>
+<text x="746" y="707" font-size="20" font-weight="400" fill="#203753" text-anchor="start">สคริปต์ขอยอดรวมของเว็บไซต์ตามรหัส :id</text>
+<text x="746" y="744" font-size="20" font-weight="400" fill="#203753" text-anchor="start">เพื่อนำไปแสดงบนหน้าเว็บ การอ่านยอด</text>
+<text x="746" y="781" font-size="20" font-weight="400" fill="#203753" text-anchor="start">ไม่เพิ่มจำนวนครั้งที่เข้าชม</text>
+<path d="M58 865 L1342 865" fill="none" stroke="#cfdaea" stroke-width="1.5" />
+<text x="58" y="902" font-size="18" font-weight="400" fill="#4a607a" text-anchor="start">กรอบเหลี่ยมแทนผู้เกี่ยวข้องภายนอก     •     กรอบมนแทนระบบ     •     ลูกศรสีน้ำเงินคือข้อมูลเข้า สีเขียวคือข้อมูลที่ระบบส่งกลับ</text>
+</svg>

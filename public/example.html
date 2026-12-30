@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ตัวอย่างตัวนับผู้เข้าชม</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100svh; display: grid; place-items: center;
+      background: #fafaf7; color: #172746;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Leelawadee UI", Tahoma, sans-serif;
+    }
+    main { width: min(100%, 40rem); padding: clamp(16px, 4vw, 32px); }
+    a, button, .label { display: inline-flex; align-items: center; gap: 8px; }
+    a { text-decoration: none; color: #38518b; font-size: .9rem; }
+    a:hover { text-decoration: underline; }
+    svg { width: 1.2em; height: 1.2em; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    article { margin-top: 16px; background: white; border: 1px solid #e0e6ef; border-radius: 22px; padding: clamp(18px, 5vw, 36px); box-shadow: 0 12px 36px #20396a09; }
+    h1 { font-size: clamp(1.3rem, 4vw, 1.75rem); line-height: 1.4; margin: 0; }
+    p { margin: 6px 0 0; font-size: .9rem; color: #51627c; }
+    code { color: #344b78; overflow-wrap: anywhere; }
+    dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 24px 0 18px; gap: 12px; }
+    dl > div { background: #eff4ff; color: #204fda; border-radius: 14px; padding: clamp(12px, 3vw, 20px); }
+    dl > div + div { background: #eaf9f5; color: #007767; }
+    dt { font-size: .9rem; font-weight: 500; }
+    dd { font: 700 clamp(1.7rem, 5vw, 2.5rem)/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: -.03em; font-variant-numeric: tabular-nums; margin: 6px 0 0; overflow-wrap: anywhere; }
+    button {
+      margin-top: 22px; color: #fff; background: #2455df; border: 0; border-radius: 10px;
+      cursor: pointer; font: inherit; font-weight: 600; padding: 11px 18px;
+    }
+    button:hover { background: #183fb8; }
+    :focus-visible { outline: 3px solid #5578ee; outline-offset: 4px; }
+    .error { display: none; color: #a22b2b; }
+    article:has([data-counter-state="error"]) .error { display: block; }
+    article:has([data-counter-state="error"]) .hint { display: none; }
+    @media (max-width: 440px) {
+      dl { gap: 8px; margin: 18px 0 14px; }
+      dt { font-size: .8rem; }
+      .label svg { display: none; }
+      button { justify-content: center; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="/" target="_top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+      กลับไปหน้ารายงาน
+    </a>
+    <article>
+      <h1>ตัวอย่างตัวนับผู้เข้าชม</h1>
+      <p>ยอดสะสมของเว็บไซต์ <code id="site"></code></p>
+      <dl aria-live="polite">
+        <div>
+          <dt class="label">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            จำนวนครั้งเข้าชม
+          </dt>
+          <dd id="visit-count">—</dd>
+        </div>
+        <div>
+          <dt class="label">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 3a4 4 0 0 1 0 8m2 4a5 5 0 0 1 4 5v1"/></svg>
+            ผู้เข้าชมไม่ซ้ำ
+          </dt>
+          <dd id="unique-count">—</dd>
+        </div>
+      </dl>
+      <p class="hint">ทุกครั้งที่โหลดหน้านี้ ระบบจะบันทึกการเข้าชมจริง 1 ครั้ง ถ้าเบราว์เซอร์ยังเก็บรหัสเดิมไว้ จำนวนผู้เข้าชมไม่ซ้ำจะเท่าเดิม</p>
+      <p class="error" role="alert">แสดงยอดไม่ได้ โปรดตรวจสอบการเชื่อมต่อ รหัสเว็บไซต์ และที่อยู่เว็บที่อนุญาตในหน้ารายงาน</p>
+      <noscript>โปรดเปิด JavaScript เพื่อใช้งานตัวนับ</noscript>
+      <button type="button" id="reload">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4v6h-6m6 0A9 9 0 1 0 20 16"/></svg>
+        โหลดหน้าใหม่เพื่อลองนับ
+      </button>
+    </article>
+  </main>
+  <script>
+    const site = new URLSearchParams(location.search).get('site') || 'demo_store';
+    document.querySelector('#site').textContent = site;
+    document.querySelector('#reload').addEventListener('click', () => location.reload());
+
+    // These two widgets share one visit, even if their scripts load independently.
+    function showCounter(target, metric) {
+      const script = document.createElement('script');
+      script.src = '/api/counter.js';
+      script.dataset.site = site;
+      script.dataset.target = target;
+      script.dataset.metric = metric;
+      script.onerror = () => { document.querySelector(target).dataset.counterState = 'error'; };
+      document.body.appendChild(script);
+    }
+    showCounter('#visit-count', 'totalVisits');
+    showCounter('#unique-count', 'uniqueVisitors');
+  </script>
+</body>
+</html>

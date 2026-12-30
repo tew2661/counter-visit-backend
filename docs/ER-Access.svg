@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 930" width="1400" height="930" role="img" aria-labelledby="d4title d4desc" xml:lang="th">
+<title id="d4title">Entity–Relationship Diagram · Access</title>
+<desc id="d4desc">ผู้ดูแลคนหนึ่งมีได้หลายบทบาท แต่ละบทบาทกำหนดสิทธิ์ เช่น reports.read สำหรับดูรายงาน และ sites.write สำหรับเพิ่มเว็บ</desc>
+<style>text{font-family:Arial,Thonburi,Tahoma,"Noto Sans Thai",sans-serif}.label{letter-spacing:1.7px}.mono{font-family:Menlo,Consolas,"Liberation Mono",monospace}</style>
+<rect x="0" y="0" width="1400" height="930" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<rect x="58" y="46" width="8" height="13" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/><rect x="71" y="39" width="8" height="20" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/><rect x="84" y="32" width="8" height="27" rx="3" fill="#2358cf" stroke="none" stroke-width="1"/>
+<text x="108" y="54" font-size="15" font-weight="700" fill="#2358cf" text-anchor="start" class="label">VISIT COUNTER   /   SYSTEM DESIGN</text>
+<text x="1342" y="54" font-size="17" font-weight="700" fill="#4a607a" text-anchor="end" class="mono">02   /   04</text>
+<text x="58" y="106" font-size="39" font-weight="700" fill="#122647" text-anchor="start">Entity–Relationship Diagram · Access</text>
+<text x="58" y="143" font-size="21" font-weight="400" fill="#4a607a" text-anchor="start">ผู้ดูแลคนหนึ่งมีได้หลายบทบาท แต่ละบทบาทกำหนดสิทธิ์ เช่น reports.read สำหรับดูรายงาน และ sites.write สำหรับเพิ่มเว็บ</text>
+
+<rect x="58" y="185" width="360" height="229" rx="12" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="58" y="185" width="360" height="44" rx="12" fill="#2358cf" stroke="none" stroke-width="2"/>
+<rect x="58" y="207" width="360" height="22" rx="0" fill="#2358cf" stroke="none" stroke-width="2"/>
+<text x="75" y="214" font-size="21" font-weight="700" fill="#fff" text-anchor="start" class="mono">users</text>
+<text x="404" y="214" font-size="16" font-weight="400" fill="#fff" text-anchor="end">ผู้ดูแล</text>
+<rect x="69" y="236" width="50" height="23" rx="5" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<text x="94" y="252" font-size="13.5" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">PK</text>
+<text x="129" y="254" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">id</text>
+<text x="405" y="254" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">UUID</text>
+<rect x="59" y="266" width="358" height="37" rx="0" fill="#f6f8fb" stroke="none" stroke-width="2"/>
+<path d="M59 266h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<rect x="69" y="273" width="50" height="23" rx="5" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<text x="94" y="289" font-size="13.5" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">UQ</text>
+<text x="129" y="291" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">login</text>
+<text x="405" y="291" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<path d="M59 303h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="129" y="328" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">password_salt</text>
+<text x="405" y="328" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">BYTEA</text>
+<rect x="59" y="340" width="358" height="37" rx="0" fill="#f6f8fb" stroke="none" stroke-width="2"/>
+<path d="M59 340h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="129" y="365" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">password_hash</text>
+<text x="405" y="365" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">BYTEA</text>
+<path d="M59 377h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="129" y="402" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">active</text>
+<text x="405" y="402" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">BOOLEAN</text>
+<rect x="520" y="185" width="360" height="118" rx="12" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="520" y="185" width="360" height="44" rx="12" fill="#00736e" stroke="none" stroke-width="2"/>
+<rect x="520" y="207" width="360" height="22" rx="0" fill="#00736e" stroke="none" stroke-width="2"/>
+<text x="537" y="214" font-size="21" font-weight="700" fill="#fff" text-anchor="start" class="mono">user_roles</text>
+<rect x="531" y="236" width="50" height="23" rx="5" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<text x="556" y="252" font-size="13.5" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">PK/FK</text>
+<text x="591" y="254" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">user_id</text>
+<text x="867" y="254" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">UUID</text>
+<path d="M521 266h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<rect x="531" y="273" width="50" height="23" rx="5" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<text x="556" y="289" font-size="13.5" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">PK/FK</text>
+<text x="591" y="291" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">role_code</text>
+<text x="867" y="291" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<rect x="982" y="185" width="360" height="118" rx="12" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="982" y="185" width="360" height="44" rx="12" fill="#122647" stroke="none" stroke-width="2"/>
+<rect x="982" y="207" width="360" height="22" rx="0" fill="#122647" stroke="none" stroke-width="2"/>
+<text x="999" y="214" font-size="21" font-weight="700" fill="#fff" text-anchor="start" class="mono">roles</text>
+<text x="1328" y="214" font-size="16" font-weight="400" fill="#fff" text-anchor="end">บทบาท</text>
+<rect x="993" y="236" width="50" height="23" rx="5" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<text x="1018" y="252" font-size="13.5" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">PK</text>
+<text x="1053" y="254" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">code</text>
+<text x="1329" y="254" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<path d="M983 266h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="1053" y="291" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">active</text>
+<text x="1329" y="291" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">BOOLEAN</text>
+<rect x="58" y="528" width="360" height="229" rx="12" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="58" y="528" width="360" height="44" rx="12" fill="#00736e" stroke="none" stroke-width="2"/>
+<rect x="58" y="550" width="360" height="22" rx="0" fill="#00736e" stroke="none" stroke-width="2"/>
+<text x="75" y="557" font-size="21" font-weight="700" fill="#fff" text-anchor="start" class="mono">auth_sessions</text>
+<rect x="69" y="579" width="50" height="23" rx="5" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<text x="94" y="595" font-size="13.5" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">PK</text>
+<text x="129" y="597" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">id</text>
+<text x="405" y="597" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">UUID</text>
+<rect x="59" y="609" width="358" height="37" rx="0" fill="#f6f8fb" stroke="none" stroke-width="2"/>
+<path d="M59 609h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<rect x="69" y="616" width="50" height="23" rx="5" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<text x="94" y="632" font-size="13.5" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">FK</text>
+<text x="129" y="634" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">user_id</text>
+<text x="405" y="634" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">UUID</text>
+<path d="M59 646h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="129" y="671" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">version</text>
+<text x="405" y="671" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">INTEGER</text>
+<rect x="59" y="683" width="358" height="37" rx="0" fill="#f6f8fb" stroke="none" stroke-width="2"/>
+<path d="M59 683h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="129" y="708" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">rotated_at</text>
+<text x="405" y="708" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TIMESTAMPTZ</text>
+<path d="M59 720h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="129" y="745" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">expires_at</text>
+<text x="405" y="745" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TIMESTAMPTZ</text>
+<rect x="520" y="406" width="360" height="192" rx="12" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="520" y="406" width="360" height="44" rx="12" fill="#00736e" stroke="none" stroke-width="2"/>
+<rect x="520" y="428" width="360" height="22" rx="0" fill="#00736e" stroke="none" stroke-width="2"/>
+<text x="537" y="435" font-size="21" font-weight="700" fill="#fff" text-anchor="start" class="mono">site_requests</text>
+<rect x="531" y="457" width="50" height="23" rx="5" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<text x="556" y="473" font-size="13.5" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">PK/FK</text>
+<text x="591" y="475" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">user_id</text>
+<text x="867" y="475" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">UUID</text>
+<rect x="521" y="487" width="358" height="37" rx="0" fill="#f6f8fb" stroke="none" stroke-width="2"/>
+<path d="M521 487h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<rect x="531" y="494" width="50" height="23" rx="5" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<text x="556" y="510" font-size="13.5" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">PK</text>
+<text x="591" y="512" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">request_key</text>
+<text x="867" y="512" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">UUID</text>
+<path d="M521 524h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="591" y="549" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">fingerprint</text>
+<text x="867" y="549" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<path d="M521 561h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<rect x="531" y="568" width="50" height="23" rx="5" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<text x="556" y="584" font-size="13.5" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">FK</text>
+<text x="591" y="586" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">site_id</text>
+<text x="867" y="586" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<rect x="520" y="700" width="360" height="81" rx="12" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="520" y="700" width="360" height="44" rx="12" fill="#2358cf" stroke="none" stroke-width="2"/>
+<rect x="520" y="722" width="360" height="22" rx="0" fill="#2358cf" stroke="none" stroke-width="2"/>
+<text x="537" y="729" font-size="21" font-weight="700" fill="#fff" text-anchor="start" class="mono">sites</text>
+<text x="866" y="729" font-size="16" font-weight="400" fill="#fff" text-anchor="end">ดูรายละเอียดหน้า 1</text>
+<rect x="531" y="751" width="50" height="23" rx="5" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<text x="556" y="767" font-size="13.5" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">PK</text>
+<text x="591" y="769" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">id</text>
+<text x="867" y="769" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<rect x="982" y="426" width="360" height="118" rx="12" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="982" y="426" width="360" height="44" rx="12" fill="#00736e" stroke="none" stroke-width="2"/>
+<rect x="982" y="448" width="360" height="22" rx="0" fill="#00736e" stroke="none" stroke-width="2"/>
+<text x="999" y="455" font-size="21" font-weight="700" fill="#fff" text-anchor="start" class="mono">role_permissions</text>
+<rect x="993" y="477" width="50" height="23" rx="5" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<text x="1018" y="493" font-size="13.5" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">PK/FK</text>
+<text x="1053" y="495" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">role_code</text>
+<text x="1329" y="495" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<path d="M983 507h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<rect x="993" y="514" width="50" height="23" rx="5" fill="#e7f7f3" stroke="none" stroke-width="2"/>
+<text x="1018" y="530" font-size="13.5" font-weight="700" fill="#00736e" text-anchor="middle" class="mono">PK/FK</text>
+<text x="1053" y="532" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">permission_code</text>
+<text x="1329" y="532" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<rect x="982" y="658" width="360" height="118" rx="12" fill="#fff" stroke="#cfdaea" stroke-width="2"/>
+<rect x="982" y="658" width="360" height="44" rx="12" fill="#122647" stroke="none" stroke-width="2"/>
+<rect x="982" y="680" width="360" height="22" rx="0" fill="#122647" stroke="none" stroke-width="2"/>
+<text x="999" y="687" font-size="21" font-weight="700" fill="#fff" text-anchor="start" class="mono">permissions</text>
+<text x="1328" y="687" font-size="16" font-weight="400" fill="#fff" text-anchor="end">สิทธิ์</text>
+<rect x="993" y="709" width="50" height="23" rx="5" fill="#edf3ff" stroke="none" stroke-width="2"/>
+<text x="1018" y="725" font-size="13.5" font-weight="700" fill="#2358cf" text-anchor="middle" class="mono">PK</text>
+<text x="1053" y="727" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">code</text>
+<text x="1329" y="727" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">TEXT</text>
+<path d="M983 739h358" fill="none" stroke="#cfdaea" stroke-width="1"/>
+<text x="1053" y="764" font-size="17" font-weight="700" fill="#122647" text-anchor="start" class="mono">active</text>
+<text x="1329" y="764" font-size="15.5" font-weight="400" fill="#4a607a" text-anchor="end" class="mono">BOOLEAN</text>
+<path d="M418 247H469v0H520" fill="none" stroke="#4a607a" stroke-width="2"/>
+<path d="M430 237v20m6 -20v20" fill="none" stroke="#4a607a" stroke-width="2"/>
+<circle cx="490" cy="247" r="6" fill="white" stroke="#4a607a" stroke-width="2"/>
+<path d="M520 237l-16 10l16 10" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="432" y="228" font-size="16" font-weight="700" fill="#122647" text-anchor="middle" class="mono">1</text>
+<text x="498" y="228" font-size="16" font-weight="700" fill="#122647" text-anchor="middle" class="mono">0..*</text>
+<path d="M982 284H931v0H880" fill="none" stroke="#4a607a" stroke-width="2"/>
+<path d="M970 274v20m-6 -20v20" fill="none" stroke="#4a607a" stroke-width="2"/>
+<circle cx="910" cy="284" r="6" fill="white" stroke="#4a607a" stroke-width="2"/>
+<path d="M880 274l16 10l-16 10" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="968" y="265" font-size="16" font-weight="700" fill="#122647" text-anchor="middle" class="mono">1</text>
+<text x="902" y="265" font-size="16" font-weight="700" fill="#122647" text-anchor="middle" class="mono">0..*</text>
+<path d="M238 414V528" fill="none" stroke="#4a607a" stroke-width="2"/>
+<path d="M228 426h20m-20 6h20" fill="none" stroke="#4a607a" stroke-width="2"/>
+<circle cx="238" cy="498" r="6" fill="white" stroke="#4a607a" stroke-width="2"/>
+<path d="M228 528l10 -16l10 16" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="258" y="434" font-size="16" font-weight="700" fill="#122647" text-anchor="start" class="mono">1</text>
+<text x="258" y="512" font-size="16" font-weight="700" fill="#122647" text-anchor="start" class="mono">0..*</text>
+<path d="M418 377H469v91H520" fill="none" stroke="#4a607a" stroke-width="2"/>
+<path d="M430 367v20m6 -20v20" fill="none" stroke="#4a607a" stroke-width="2"/>
+<circle cx="490" cy="468" r="6" fill="white" stroke="#4a607a" stroke-width="2"/>
+<path d="M520 458l-16 10l16 10" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="432" y="358" font-size="16" font-weight="700" fill="#122647" text-anchor="middle" class="mono">1</text>
+<text x="498" y="449" font-size="16" font-weight="700" fill="#122647" text-anchor="middle" class="mono">0..*</text>
+<path d="M700 700V598" fill="none" stroke="#4a607a" stroke-width="2"/>
+<path d="M690 688h20m-20 -6h20" fill="none" stroke="#4a607a" stroke-width="2"/>
+<circle cx="700" cy="628" r="6" fill="white" stroke="#4a607a" stroke-width="2"/>
+<path d="M690 598l10 16l10 -16" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="720" y="692" font-size="16" font-weight="700" fill="#122647" text-anchor="start" class="mono">1</text>
+<text x="720" y="626" font-size="16" font-weight="700" fill="#122647" text-anchor="start" class="mono">0..*</text>
+<path d="M1162 303V426" fill="none" stroke="#4a607a" stroke-width="2"/>
+<path d="M1152 315h20m-20 6h20" fill="none" stroke="#4a607a" stroke-width="2"/>
+<circle cx="1162" cy="396" r="6" fill="white" stroke="#4a607a" stroke-width="2"/>
+<path d="M1152 426l10 -16l10 16" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1182" y="323" font-size="16" font-weight="700" fill="#122647" text-anchor="start" class="mono">1</text>
+<text x="1182" y="410" font-size="16" font-weight="700" fill="#122647" text-anchor="start" class="mono">0..*</text>
+<path d="M1162 658V544" fill="none" stroke="#4a607a" stroke-width="2"/>
+<path d="M1152 646h20m-20 -6h20" fill="none" stroke="#4a607a" stroke-width="2"/>
+<circle cx="1162" cy="574" r="6" fill="white" stroke="#4a607a" stroke-width="2"/>
+<path d="M1152 544l10 16l10 -16" fill="none" stroke="#4a607a" stroke-width="2"/>
+<text x="1182" y="650" font-size="16" font-weight="700" fill="#122647" text-anchor="start" class="mono">1</text>
+<text x="1182" y="572" font-size="16" font-weight="700" fill="#122647" text-anchor="start" class="mono">0..*</text>
+<text x="58" y="831" font-size="18" font-weight="400" fill="#4a607a" text-anchor="start">PK/FK คือคอลัมน์ที่เป็นทั้งคีย์หลักและคีย์นอก     •     UQ คือค่าที่ห้ามซ้ำ     •     0..* หมายถึงศูนย์รายการขึ้นไป     •     rotated_at ว่างได้จนกว่าจะต่ออายุครั้งแรก</text>
+<path d="M58 865H1342" fill="none" stroke="#cfdaea" stroke-width="1.5"/>
+<text x="58" y="902" font-size="18" font-weight="400" fill="#4a607a" text-anchor="start">การเพิ่มเว็บไซต์ใช้ user_id และ request_key เป็นคีย์ร่วม และตรวจ fingerprint ของข้อมูลเดิม เพื่อป้องกันคำขอซ้ำสร้างเว็บไซต์ซ้ำ</text>
+</svg>

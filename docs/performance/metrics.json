@@ -1,0 +1,1023 @@
+{
+  "units": "ms except rps = 1000 / mean (serial calls per second). SQL counts exclude transaction control and HTTP guards. First pass is outside warmed A/B.",
+  "results": {
+    "report60": {
+      "oldQueries": 6,
+      "queries": 1,
+      "p95BudgetMs": 300,
+      "pass": true,
+      "firstPassMs": [
+        129.938,
+        101.596
+      ],
+      "baseline": {
+        "n": 12,
+        "p50": 118.597,
+        "p95": 186.838,
+        "p99": 186.838,
+        "mean": 125.323,
+        "sd": 18.779,
+        "rps": 7.979
+      },
+      "candidate": {
+        "n": 12,
+        "p50": 96.511,
+        "p95": 121.297,
+        "p99": 121.297,
+        "mean": 99.308,
+        "sd": 7.196,
+        "rps": 10.07
+      }
+    },
+    "report14": {
+      "oldQueries": 6,
+      "queries": 1,
+      "p95BudgetMs": 300,
+      "pass": true,
+      "firstPassMs": [
+        55.227,
+        31.337
+      ],
+      "baseline": {
+        "n": 16,
+        "p50": 41.435,
+        "p95": 42.538,
+        "p99": 42.538,
+        "mean": 41.534,
+        "sd": 0.68,
+        "rps": 24.076
+      },
+      "candidate": {
+        "n": 16,
+        "p50": 30.388,
+        "p95": 31.73,
+        "p99": 31.73,
+        "mean": 30.524,
+        "sd": 0.619,
+        "rps": 32.761
+      }
+    },
+    "reportHot": {
+      "oldQueries": 7,
+      "queries": 2,
+      "p95BudgetMs": 300,
+      "pass": true,
+      "firstPassMs": [
+        50.289,
+        23.683
+      ],
+      "baseline": {
+        "n": 12,
+        "p50": 18.84,
+        "p95": 19.594,
+        "p99": 19.594,
+        "mean": 18.971,
+        "sd": 0.321,
+        "rps": 52.713
+      },
+      "candidate": {
+        "n": 12,
+        "p50": 21.399,
+        "p95": 21.873,
+        "p99": 21.873,
+        "mean": 21.498,
+        "sd": 0.29,
+        "rps": 46.515
+      }
+    },
+    "reportNarrow": {
+      "oldQueries": 7,
+      "queries": 2,
+      "p95BudgetMs": 300,
+      "pass": true,
+      "firstPassMs": [
+        4.068,
+        3.554
+      ],
+      "baseline": {
+        "n": 12,
+        "p50": 2.768,
+        "p95": 3.242,
+        "p99": 3.242,
+        "mean": 2.823,
+        "sd": 0.149,
+        "rps": 354.183
+      },
+      "candidate": {
+        "n": 12,
+        "p50": 2.091,
+        "p95": 2.578,
+        "p99": 2.578,
+        "mean": 2.149,
+        "sd": 0.169,
+        "rps": 465.332
+      }
+    },
+    "reportEmpty": {
+      "oldQueries": 7,
+      "queries": 2,
+      "p95BudgetMs": 300,
+      "pass": true,
+      "firstPassMs": [
+        0.66,
+        1.236
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 0.58,
+        "p95": 0.702,
+        "p99": 0.702,
+        "mean": 0.59,
+        "sd": 0.06,
+        "rps": 1693.946
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 0.524,
+        "p95": 1.033,
+        "p99": 1.033,
+        "mean": 0.579,
+        "sd": 0.167,
+        "rps": 1726.668
+      }
+    },
+    "reportDay": {
+      "oldQueries": 6,
+      "queries": 1,
+      "p95BudgetMs": 300,
+      "pass": true,
+      "firstPassMs": [
+        5.251,
+        2.19
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 2.908,
+        "p95": 3.045,
+        "p99": 3.045,
+        "mean": 2.903,
+        "sd": 0.093,
+        "rps": 344.529
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 1.811,
+        "p95": 1.915,
+        "p99": 1.915,
+        "mean": 1.803,
+        "sd": 0.06,
+        "rps": 554.744
+      }
+    },
+    "historyFirst": {
+      "oldQueries": 2,
+      "queries": 1,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        7.742,
+        7.513
+      ],
+      "baseline": {
+        "n": 20,
+        "p50": 5.7,
+        "p95": 6.232,
+        "p99": 6.764,
+        "mean": 5.815,
+        "sd": 0.279,
+        "rps": 171.977
+      },
+      "candidate": {
+        "n": 20,
+        "p50": 6,
+        "p95": 6.568,
+        "p99": 6.617,
+        "mean": 6.102,
+        "sd": 0.256,
+        "rps": 163.878
+      }
+    },
+    "historyDeep": {
+      "oldQueries": 2,
+      "queries": 1,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        39.477,
+        11.524
+      ],
+      "baseline": {
+        "n": 15,
+        "p50": 27.061,
+        "p95": 27.667,
+        "p99": 27.667,
+        "mean": 26.939,
+        "sd": 0.391,
+        "rps": 37.121
+      },
+      "candidate": {
+        "n": 15,
+        "p50": 10.15,
+        "p95": 10.589,
+        "p99": 10.589,
+        "mean": 10.124,
+        "sd": 0.278,
+        "rps": 98.776
+      }
+    },
+    "historyMid": {
+      "oldQueries": 2,
+      "queries": 1,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        18.409,
+        9.243
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 16.932,
+        "p95": 17.579,
+        "p99": 17.579,
+        "mean": 17,
+        "sd": 0.276,
+        "rps": 58.825
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 8.874,
+        "p95": 9.864,
+        "p99": 9.864,
+        "mean": 8.93,
+        "sd": 0.433,
+        "rps": 111.983
+      }
+    },
+    "historyFinal": {
+      "oldQueries": 2,
+      "queries": 1,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        28.56,
+        10.662
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 27.464,
+        "p95": 28.294,
+        "p99": 28.294,
+        "mean": 27.567,
+        "sd": 0.34,
+        "rps": 36.275
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 10.155,
+        "p95": 10.583,
+        "p99": 10.583,
+        "mean": 10.192,
+        "sd": 0.217,
+        "rps": 98.113
+      }
+    },
+    "historyOutside": {
+      "oldQueries": 2,
+      "queries": 1,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        28.207,
+        10.235
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 27.105,
+        "p95": 27.864,
+        "p99": 27.864,
+        "mean": 27.186,
+        "sd": 0.444,
+        "rps": 36.784
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 9.971,
+        "p95": 11.425,
+        "p99": 11.425,
+        "mean": 10.099,
+        "sd": 0.529,
+        "rps": 99.021
+      }
+    },
+    "historyHot": {
+      "oldQueries": 3,
+      "queries": 2,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        1.184,
+        1.571
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 0.867,
+        "p95": 0.94,
+        "p99": 0.94,
+        "mean": 0.863,
+        "sd": 0.045,
+        "rps": 1158.413
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 0.972,
+        "p95": 1.352,
+        "p99": 1.352,
+        "mean": 1.018,
+        "sd": 0.123,
+        "rps": 982.544
+      }
+    },
+    "historyNarrow": {
+      "oldQueries": 3,
+      "queries": 2,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        1.491,
+        1.55
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 0.675,
+        "p95": 0.757,
+        "p99": 0.757,
+        "mean": 0.679,
+        "sd": 0.047,
+        "rps": 1472.718
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 0.815,
+        "p95": 0.878,
+        "p99": 0.878,
+        "mean": 0.818,
+        "sd": 0.031,
+        "rps": 1222.55
+      }
+    },
+    "historyEmpty": {
+      "oldQueries": 3,
+      "queries": 2,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        0.421,
+        0.64
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 0.206,
+        "p95": 0.242,
+        "p99": 0.242,
+        "mean": 0.21,
+        "sd": 0.016,
+        "rps": 4769.85
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 0.335,
+        "p95": 0.372,
+        "p99": 0.372,
+        "mean": 0.342,
+        "sd": 0.015,
+        "rps": 2926.188
+      }
+    },
+    "historySingle": {
+      "oldQueries": 3,
+      "queries": 2,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        0.392,
+        0.526
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 0.251,
+        "p95": 0.334,
+        "p99": 0.334,
+        "mean": 0.255,
+        "sd": 0.029,
+        "rps": 3924.197
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 0.326,
+        "p95": 0.639,
+        "p99": 0.639,
+        "mean": 0.353,
+        "sd": 0.098,
+        "rps": 2836.747
+      }
+    },
+    "list": {
+      "oldQueries": 1,
+      "queries": 1,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        19.085,
+        6.288
+      ],
+      "baseline": {
+        "n": 16,
+        "p50": 18.759,
+        "p95": 19.093,
+        "p99": 19.093,
+        "mean": 18.81,
+        "sd": 0.153,
+        "rps": 53.163
+      },
+      "candidate": {
+        "n": 16,
+        "p50": 4.879,
+        "p95": 5.228,
+        "p99": 5.228,
+        "mean": 4.879,
+        "sd": 0.195,
+        "rps": 204.959
+      }
+    },
+    "lookup": {
+      "oldQueries": 1,
+      "queries": 1,
+      "p95BudgetMs": 15,
+      "pass": true,
+      "firstPassMs": [
+        0.216,
+        2.634
+      ],
+      "baseline": {
+        "n": 30,
+        "p50": 0.048,
+        "p95": 0.068,
+        "p99": 0.071,
+        "mean": 0.05,
+        "sd": 0.007,
+        "rps": 19895.588
+      },
+      "candidate": {
+        "n": 30,
+        "p50": 0.1,
+        "p95": 0.326,
+        "p99": 0.848,
+        "mean": 0.156,
+        "sd": 0.142,
+        "rps": 6430.525
+      }
+    },
+    "total": {
+      "oldQueries": 1,
+      "queries": 1,
+      "p95BudgetMs": 50,
+      "pass": true,
+      "firstPassMs": [
+        4.318,
+        4.544
+      ],
+      "baseline": {
+        "n": 30,
+        "p50": 3.863,
+        "p95": 4.062,
+        "p99": 4.093,
+        "mean": 3.886,
+        "sd": 0.079,
+        "rps": 257.308
+      },
+      "candidate": {
+        "n": 30,
+        "p50": 3.876,
+        "p95": 4.021,
+        "p99": 4.132,
+        "mean": 3.894,
+        "sd": 0.084,
+        "rps": 256.792
+      }
+    },
+    "totalSmall": {
+      "oldQueries": 1,
+      "queries": 1,
+      "p95BudgetMs": 50,
+      "pass": true,
+      "firstPassMs": [
+        0.495,
+        0.303
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 0.132,
+        "p95": 0.152,
+        "p99": 0.152,
+        "mean": 0.134,
+        "sd": 0.008,
+        "rps": 7446.709
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 0.14,
+        "p95": 0.156,
+        "p99": 0.156,
+        "mean": 0.143,
+        "sd": 0.007,
+        "rps": 6988.516
+      }
+    },
+    "insert": {
+      "oldQueries": 1,
+      "queries": 1,
+      "p95BudgetMs": 15,
+      "pass": true,
+      "firstPassMs": [
+        4.109,
+        0.761
+      ],
+      "baseline": {
+        "n": 25,
+        "p50": 0.08,
+        "p95": 0.125,
+        "p99": 0.128,
+        "mean": 0.082,
+        "sd": 0.019,
+        "rps": 12251.389
+      },
+      "candidate": {
+        "n": 25,
+        "p50": 0.092,
+        "p95": 0.174,
+        "p99": 0.987,
+        "mean": 0.139,
+        "sd": 0.175,
+        "rps": 7171.794
+      }
+    },
+    "retry": {
+      "oldQueries": 1,
+      "queries": 2,
+      "p95BudgetMs": 15,
+      "pass": true,
+      "firstPassMs": [
+        0.099,
+        0.264
+      ],
+      "baseline": {
+        "n": 12,
+        "p50": 0.048,
+        "p95": 0.08,
+        "p99": 0.08,
+        "mean": 0.051,
+        "sd": 0.009,
+        "rps": 19625.224
+      },
+      "candidate": {
+        "n": 12,
+        "p50": 0.138,
+        "p95": 0.195,
+        "p99": 0.195,
+        "mean": 0.144,
+        "sd": 0.018,
+        "rps": 6967.63
+      }
+    },
+    "csv": {
+      "oldQueries": 101,
+      "queries": 101,
+      "p95BudgetMs": 1000,
+      "pass": true,
+      "firstPassMs": [
+        265.269,
+        229.182
+      ],
+      "baseline": {
+        "n": 5,
+        "p50": 238.254,
+        "p95": 243.197,
+        "p99": 243.197,
+        "mean": 238.686,
+        "sd": 3.358,
+        "rps": 4.19
+      },
+      "candidate": {
+        "n": 5,
+        "p50": 209.79,
+        "p95": 225.092,
+        "p99": 225.092,
+        "mean": 213.118,
+        "sd": 6.77,
+        "rps": 4.692
+      }
+    },
+    "csvNarrow": {
+      "oldQueries": 2,
+      "queries": 2,
+      "p95BudgetMs": 1000,
+      "pass": true,
+      "firstPassMs": [
+        2.157,
+        2.217
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 1.246,
+        "p95": 1.526,
+        "p99": 1.526,
+        "mean": 1.308,
+        "sd": 0.105,
+        "rps": 764.419
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 1.444,
+        "p95": 2.187,
+        "p99": 2.187,
+        "mean": 1.603,
+        "sd": 0.283,
+        "rps": 624.014
+      }
+    },
+    "exactlyOne": {
+      "oldQueries": 3,
+      "queries": 2,
+      "p95BudgetMs": 80,
+      "pass": true,
+      "firstPassMs": [
+        3.703,
+        0.537
+      ],
+      "baseline": {
+        "n": 10,
+        "p50": 0.193,
+        "p95": 0.255,
+        "p99": 0.255,
+        "mean": 0.198,
+        "sd": 0.022,
+        "rps": 5046.995
+      },
+      "candidate": {
+        "n": 10,
+        "p50": 0.272,
+        "p95": 0.312,
+        "p99": 0.312,
+        "mean": 0.286,
+        "sd": 0.019,
+        "rps": 3499.766
+      }
+    },
+    "login": {
+      "queries": 3,
+      "p95BudgetMs": 250,
+      "pass": true,
+      "baseline": null,
+      "candidate": {
+        "n": 20,
+        "p50": 21.939,
+        "p95": 22.404,
+        "p99": 22.404,
+        "mean": 21.989,
+        "sd": 0.338,
+        "rps": 45.478,
+        "queries": 3
+      }
+    },
+    "checkAccess": {
+      "queries": 1,
+      "p95BudgetMs": 15,
+      "pass": true,
+      "baseline": null,
+      "candidate": {
+        "n": 20,
+        "p50": 0.24,
+        "p95": 0.319,
+        "p99": 0.349,
+        "mean": 0.254,
+        "sd": 0.037,
+        "rps": 3933.17,
+        "queries": 1
+      }
+    },
+    "refresh": {
+      "queries": 2,
+      "p95BudgetMs": 15,
+      "pass": true,
+      "baseline": null,
+      "candidate": {
+        "n": 20,
+        "p50": 0.386,
+        "p95": 0.473,
+        "p99": 0.557,
+        "mean": 0.396,
+        "sd": 0.056,
+        "rps": 2522.849,
+        "queries": 2
+      }
+    },
+    "createSite": {
+      "queries": 3,
+      "p95BudgetMs": 15,
+      "pass": true,
+      "baseline": {
+        "n": 20,
+        "p50": 0.063,
+        "p95": 0.144,
+        "p99": 0.959,
+        "mean": 0.117,
+        "sd": 0.195,
+        "rps": 8569.3
+      },
+      "candidate": {
+        "n": 20,
+        "p50": 0.497,
+        "p95": 0.786,
+        "p99": 0.825,
+        "mean": 0.557,
+        "sd": 0.132,
+        "rps": 1796.595,
+        "queries": 3
+      }
+    },
+    "repeatSite": {
+      "queries": 3,
+      "p95BudgetMs": 15,
+      "pass": true,
+      "baseline": null,
+      "candidate": {
+        "n": 20,
+        "p50": 0.37,
+        "p95": 0.426,
+        "p99": 0.452,
+        "mean": 0.381,
+        "sd": 0.026,
+        "rps": 2623.424,
+        "queries": 3
+      }
+    },
+    "logout": {
+      "queries": 1,
+      "p95BudgetMs": 15,
+      "pass": true,
+      "baseline": null,
+      "candidate": {
+        "n": 20,
+        "p50": 0.08,
+        "p95": 0.121,
+        "p99": 0.124,
+        "mean": 0.087,
+        "sd": 0.018,
+        "rps": 11526.268,
+        "queries": 1
+      }
+    }
+  },
+  "mixedFourWorkers": {
+    "order": [
+      "report14",
+      "historyDeep",
+      "total",
+      "rollbackInsert"
+    ],
+    "candidate": [
+      {
+        "elapsedMs": 386.62083299999995,
+        "rate": 124.1526475113668,
+        "values": [
+          {
+            "n": 12,
+            "p50": 31.254,
+            "p95": 41.357,
+            "p99": 41.357,
+            "mean": 32.215,
+            "sd": 2.833,
+            "rps": 31.042
+          },
+          {
+            "n": 12,
+            "p50": 10.649,
+            "p95": 26.981,
+            "p99": 26.981,
+            "mean": 12.241,
+            "sd": 4.466,
+            "rps": 81.692
+          },
+          {
+            "n": 12,
+            "p50": 4.38,
+            "p95": 6.129,
+            "p99": 6.129,
+            "mean": 4.524,
+            "sd": 0.5,
+            "rps": 221.053
+          },
+          {
+            "n": 12,
+            "p50": 0.473,
+            "p95": 4.529,
+            "p99": 4.529,
+            "mean": 0.883,
+            "sd": 1.111,
+            "rps": 1131.875
+          }
+        ]
+      },
+      {
+        "elapsedMs": 371.2419170000003,
+        "rate": 129.29574437037496,
+        "values": [
+          {
+            "n": 12,
+            "p50": 30.88,
+            "p95": 34.307,
+            "p99": 34.307,
+            "mean": 30.936,
+            "sd": 1.223,
+            "rps": 32.325
+          },
+          {
+            "n": 12,
+            "p50": 10.564,
+            "p95": 12.376,
+            "p99": 12.376,
+            "mean": 10.783,
+            "sd": 0.55,
+            "rps": 92.742
+          },
+          {
+            "n": 12,
+            "p50": 4.341,
+            "p95": 4.934,
+            "p99": 4.934,
+            "mean": 4.378,
+            "sd": 0.179,
+            "rps": 228.434
+          },
+          {
+            "n": 12,
+            "p50": 0.361,
+            "p95": 1.485,
+            "p99": 1.485,
+            "mean": 0.473,
+            "sd": 0.313,
+            "rps": 2115.128
+          }
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "elapsedMs": 556.5550409999998,
+        "rate": 86.24483916946502,
+        "values": [
+          {
+            "n": 12,
+            "p50": 45.256,
+            "p95": 53.171,
+            "p99": 53.171,
+            "mean": 46.378,
+            "sd": 2.59,
+            "rps": 21.562
+          },
+          {
+            "n": 12,
+            "p50": 29.481,
+            "p95": 33.18,
+            "p99": 33.18,
+            "mean": 30.191,
+            "sd": 1.467,
+            "rps": 33.122
+          },
+          {
+            "n": 12,
+            "p50": 4.365,
+            "p95": 6.002,
+            "p99": 6.002,
+            "mean": 4.553,
+            "sd": 0.476,
+            "rps": 219.635
+          },
+          {
+            "n": 12,
+            "p50": 0.368,
+            "p95": 1.935,
+            "p99": 1.935,
+            "mean": 0.539,
+            "sd": 0.438,
+            "rps": 1855.755
+          }
+        ]
+      },
+      {
+        "elapsedMs": 526.0707499999999,
+        "rate": 91.24248021772739,
+        "values": [
+          {
+            "n": 12,
+            "p50": 43.81,
+            "p95": 45.428,
+            "p99": 45.428,
+            "mean": 43.838,
+            "sd": 0.817,
+            "rps": 22.811
+          },
+          {
+            "n": 12,
+            "p50": 28.218,
+            "p95": 29.031,
+            "p99": 29.031,
+            "mean": 28.353,
+            "sd": 0.303,
+            "rps": 35.27
+          },
+          {
+            "n": 12,
+            "p50": 4.298,
+            "p95": 4.481,
+            "p99": 4.481,
+            "mean": 4.317,
+            "sd": 0.082,
+            "rps": 231.667
+          },
+          {
+            "n": 12,
+            "p50": 0.217,
+            "p95": 1.111,
+            "p99": 1.111,
+            "mean": 0.353,
+            "sd": 0.292,
+            "rps": 2829.464
+          }
+        ]
+      }
+    ]
+  },
+  "resourceSamples": {
+    "before": {
+      "db": {
+        "blks_hit": "5638957",
+        "blks_read": "15096",
+        "blk_read_time": 408.01,
+        "temp_bytes": "126491840",
+        "deadlocks": "0",
+        "conflicts": "0"
+      },
+      "locks": {
+        "waiting": "0"
+      },
+      "cpu": {
+        "user": 363994,
+        "system": 50255
+      },
+      "ram": {
+        "rss": 181698560,
+        "heapTotal": 75677696,
+        "heapUsed": 49591656,
+        "external": 11755559,
+        "arrayBuffers": 7395210
+      }
+    },
+    "after": {
+      "db": {
+        "blks_hit": "10121302",
+        "blks_read": "19529",
+        "blk_read_time": 415.911,
+        "temp_bytes": "345685184",
+        "deadlocks": "0",
+        "conflicts": "0"
+      },
+      "locks": {
+        "waiting": "0"
+      },
+      "cpu": {
+        "user": 3812111,
+        "system": 185612
+      },
+      "ram": {
+        "rss": 307068928,
+        "heapTotal": 217808896,
+        "heapUsed": 186750152,
+        "external": 10226006,
+        "arrayBuffers": 5836492
+      }
+    },
+    "postgres": [
+      {
+        "label": "legacy",
+        "rssKiB": 61456,
+        "cpuMMSS": "0:04.98"
+      },
+      {
+        "label": "candidate",
+        "rssKiB": 56736,
+        "cpuMMSS": "0:03.91"
+      }
+    ]
+  }
+}
